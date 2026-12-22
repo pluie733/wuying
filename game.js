@@ -160,6 +160,11 @@ function lobbyInit(){
  $('#pname').textContent=S.name;$('#plv').textContent='Lv.'+S.lv;
  $$('.mode').forEach(m=>m.onclick=()=>{MODE=m.dataset.m;$$('.mode').forEach(x=>x.classList.toggle('sel',x===m));$('#startSub').textContent=MODES[MODE].name+' ›'});
  $('#startBtn').onclick=()=>matchmake();
+ const nm=$('#nameModal'),ni=$('#nameInput');
+ $('#profBtn').onclick=()=>{ni.value=S.name;nm.style.display='flex';setTimeout(()=>ni.focus(),50)};
+ $('#nameCancel').onclick=()=>{nm.style.display='none'};
+ const okName=()=>{const v=ni.value.trim().slice(0,10);if(v){S.name=v;save();$('#pname').textContent=v;toast&&0}nm.style.display='none'};
+ $('#nameOk').onclick=okName;ni.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter')okName()});
  $$('.tab').forEach(t=>t.onclick=()=>tab(t.dataset.t));
  $$('[data-go]').forEach(b=>b.onclick=()=>tab(b.dataset.go));
  // activity polaroids
