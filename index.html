@@ -136,7 +136,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
  <div class="brand ts"><b>雾樱空投</b><i>MISTBLOOM DROP</i></div>
  <nav class="tabs glass"><button class="tab on" data-t="lobby">大厅</button><button class="tab" data-t="armory">军械</button><button class="tab" data-t="ware">仓库</button><button class="tab" data-t="season">赛季</button></nav>
  <div class="tray ts"><span>✉</span><span>好友 12</span><span>⚙</span></div>
- <div class="prof glass ts"><img src="avatar.jpg" alt=""><div><b id="pname">周迟</b><small>樱冠 III<em id="plv">Lv.72</em></small></div></div>
+ <div class="prof glass ts" id="profBtn" style="cursor:pointer"><img src="avatar.jpg" alt=""><div><b id="pname">周迟</b><small>樱冠 III<em id="plv">Lv.72</em></small></div><span style="font-size:13px;opacity:.85;margin-left:4px">✎</span></div>
+ <div id="nameModal" style="position:absolute;inset:0;z-index:30;display:none;align-items:center;justify-content:center;background:rgba(70,45,60,.35)"><div class="glass ts" style="padding:20px 24px;min-width:300px;text-align:center"><b style="font-size:16px;letter-spacing:.2em">修改昵称</b><input id="nameInput" maxlength="10" style="display:block;width:100%;margin:14px 0;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.85);color:#4a3340;font-size:16px;text-align:center;user-select:text;-webkit-user-select:text"><div style="display:flex;gap:10px;justify-content:center"><button id="nameCancel" style="padding:8px 22px;border-radius:10px;background:rgba(255,255,255,.5);color:#5a3c48">取消</button><button id="nameOk" style="padding:8px 22px;border-radius:10px;background:#c44a5a;color:#fff;font-weight:700">保存</button></div></div></div>
  <div class="leftcol">
   <button id="startBtn" class="glass ts"><b>开始游戏</b><span id="startSub">樱岛 · 经典 ›</span></button>
   <button class="mode glass ts sel" data-m="br"><span>樱岛 · 经典<small>60 人 · 跳伞 · 缩圈</small></span>›</button>
@@ -194,5 +195,5 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
  <div id="result"><div class="card glass ts"><div id="rTitle"></div><div id="rSub"></div><div id="rStats"></div><div class="row"><button id="bLobby">返回大厅</button><button id="bAgain">再来一局</button></div></div></div>
 </section>
 </div>
-<script src="game.js?v=2"></script>
+<script src="game.js?v=3"></script>
 </body></html>
